@@ -3,3 +3,5 @@
 *.key
 .secrets/
 .env
+keystore/
+# NUNCA subir claves privadas - las publicas *_pub.pem SI se permiten
