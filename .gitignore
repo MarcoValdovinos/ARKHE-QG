@@ -2,3 +2,4 @@
 *_priv.key
 *.key
 .secrets/
+.env

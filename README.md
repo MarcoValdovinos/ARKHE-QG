@@ -42,3 +42,8 @@ chmod +x arkhe-verify-*
 ./arkhe-verify-linux-amd64
 (c) 2026 Marco Antonio Rojas Valdovinos - Todos los derechos reservados
 ARKHE-QG v1.2 - Toluca, Mexico
+
+---
+### KRONOS Auditor v2.1
+Indicadores heuristicos, NO auditoria formal.
+Ver `tools/auditor/README.md` - `python3 tools/auditor/auditor_kronos.py tu_archivo.sol`
