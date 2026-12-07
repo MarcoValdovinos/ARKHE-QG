@@ -1,0 +1,4 @@
+*_priv.pem
+*_priv.key
+*.key
+.secrets/
